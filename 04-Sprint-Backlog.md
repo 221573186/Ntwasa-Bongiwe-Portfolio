@@ -34,8 +34,6 @@ The project was divided into four one-week sprints. Here is the breakdown of the
 
 **Reflection:**
 
-### Sprint Backlog: Reflection
-
 **Situation**
 Once our Product Backlog was set, we needed to plan our execution. We had to group the work into Sprints to deliver value incrementally rather than trying to do everything at the last minute. 
 
