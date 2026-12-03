@@ -149,5 +149,18 @@
     *   None at this stage. All planned tasks for the week were completed through our online group collaboration.
 
 
-## Reflection 
-The Agile Logbook was perhaps the most eye opening part of the project. Writing down our daily standup across multiple documents forced me to confront our bottlenecks honestly across all three weeks of development. My role included updating the logbook daily, setting up the Trello board and helping teammates overcome their struggles with the new software. Reflecting on this taught me that communication and transparency are the most critical parts of Agile. For example, when we hit a blocker on July 21 with team members not knowing Trello, we tracked it and the next day I adapted by creating detailed descriptions and labels for every card. Later, in Week 3, when supplier pricing delayed our CPE costing, the logbook shows how we pivoted to AP coverage mapping to keep momentum. By tracking our impediments, we were able to solve them as a team. This connects directly back to our Team Charter, where we promised to empower and respect each other's skill levels, proving that our Sprint Backlog wasn't just a static list but a living document we adapted to ensure we delivered a confident presentation and a solid technical architecture plan.
+**Reflection:**
+
+
+**Situation**
+Our project required daily coordination to ensure we met our deadlines and to resolve problems quickly. We needed a way to track our daily progress, plan our next steps, and document our daily standup meetings.
+
+**Task**
+My task was to actively participate in our daily standups and document them in the Agile Logbook. I needed to record what was completed, what was planned for the next day, and crucially identify any impediments or blockers the team was facing.
+
+**Action**
+I maintained the logbook throughout the week (from 21 July to 24 July), documenting our daily standups. When we hit roadblocks, I logged them honestly. For example, I recorded that some team members were unfamiliar with Trello, which slowed us down, and that scheduling practice sessions for our presentation was difficult due to different timetables. Instead of just writing down the problems, I used the standups to address them—like taking the time to finalize the presentation slides together when they took longer than expected.
+
+**Result**
+The Agile Logbook provided a transparent record of our team's velocity and challenges. By logging our impediments daily, we were able to adapt our plans (e.g., spending extra time on presentation practice). I learned that **standups and logbooks are not just administrative tasks; they are early-warning systems.** Documenting our blockers allowed us to solve them as a team before they jeopardized our final submission. It taught me the importance of honest, daily communication in Agile development.
+ 
